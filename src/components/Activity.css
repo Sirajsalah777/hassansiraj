@@ -1,0 +1,83 @@
+.activity {
+  background: var(--white);
+  border-top: 1px solid var(--light-line);
+}
+
+.activity__content {
+  max-width: 800px;
+  margin-bottom: 3rem;
+}
+
+.activity__intro {
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 300;
+  color: var(--teal-dark);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.activity__text {
+  font-size: 0.95rem;
+  line-height: 1.9;
+  margin-bottom: 1.25rem;
+  max-width: 720px;
+}
+
+.activity__text--muted {
+  color: var(--mid-grey);
+  margin-bottom: 0;
+}
+
+.activity__quote-card {
+  background: var(--parchment);
+  padding: clamp(2rem, 4vw, 3rem);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--light-line);
+  max-width: 800px;
+}
+
+.activity__quote-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(139, 94, 74, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 94, 74, 0.06) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.activity__quote-card blockquote {
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--charcoal);
+  line-height: 1.55;
+  border-left: 3px solid var(--warm-brown);
+  padding-left: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.activity__quote-card cite {
+  display: block;
+  margin-top: 1.5rem;
+  font-size: 0.72rem;
+  font-style: normal;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--stone);
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .activity__content {
+    margin-bottom: 2rem;
+  }
+
+  .activity__quote-card {
+    padding: 1.5rem;
+  }
+}

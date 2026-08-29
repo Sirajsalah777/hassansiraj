@@ -1,0 +1,97 @@
+.missions {
+  background: var(--white);
+}
+
+.missions__intro {
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 300;
+  color: var(--teal-dark);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.missions__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.missions__card {
+  background: var(--parchment);
+  padding: 2rem 1.75rem;
+  border: 1px solid var(--light-line);
+  transition: all 0.3s ease;
+}
+
+.missions__card:hover {
+  border-color: var(--warm-brown);
+  box-shadow: 0 4px 20px rgba(201, 123, 74, 0.12);
+}
+
+.missions__card-header {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--light-line);
+}
+
+.missions__card-title {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--warm-brown);
+  font-weight: 500;
+  margin: 0;
+}
+
+.missions__card-subtitle {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.missions__card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.missions__card-location {
+  font-size: 0.82rem;
+  color: var(--mid-grey);
+  font-weight: 400;
+}
+
+.missions__card-type {
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--stone);
+  padding: 0.35rem 0.75rem;
+  background: rgba(196, 168, 130, 0.12);
+}
+
+@media (max-width: 768px) {
+  .missions__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .missions__card {
+    padding: 1.5rem;
+  }
+
+  .missions__card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}

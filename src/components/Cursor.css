@@ -1,0 +1,29 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  pointer-events: none;
+  mix-blend-mode: difference;
+}
+
+.cursor span {
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border: 1px solid #F5F0E8;
+  transform: rotate(45deg);
+  transition: width 0.25s, height 0.25s, margin 0.25s, background 0.25s;
+}
+
+.cursor--hover span {
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  background: rgba(196, 168, 130, 0.25);
+}
+
+@media (pointer: coarse) {
+  .cursor { display: none; }
+}

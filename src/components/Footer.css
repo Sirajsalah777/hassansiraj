@@ -1,0 +1,44 @@
+.footer {
+  background: var(--teal-dark);
+  padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 5vw, 5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.footer__content {
+  text-align: center;
+}
+
+.footer__name {
+  font-family: var(--display);
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 300;
+  color: var(--white);
+  margin: 0 0 0.5rem;
+  letter-spacing: 0.1em;
+}
+
+.footer__title {
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--stone);
+  margin: 0 0 0.75rem;
+}
+
+.footer__info {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: rgba(245, 240, 232, 0.5);
+  margin: 0;
+}
+
+.footer__copy {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: rgba(245, 240, 232, 0.3);
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(245, 240, 232, 0.1);
+}
