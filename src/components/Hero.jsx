@@ -17,7 +17,7 @@ export default function Hero({ setActiveSection }) {
         </div>
         <div className="hero__cta">
           <button className="btn btn-primary" onClick={() => setActiveSection('contact')}>{t.hero.ctaContact}</button>
-          <button className="btn btn-outline" onClick={() => setActiveSection('expertise')}>{t.hero.ctaExpertise}</button>
+          <button className="btn btn-outline" onClick={() => setActiveSection('missions')}>{t.hero.ctaExpertise}</button>
         </div>
       </div>
     </section>

@@ -24,7 +24,7 @@ export const content = {
       tagline:
         "De l'analyse territoriale à la définition de stratégies et de solutions adaptées, j'accompagne les acteurs publics et privés dans leurs projets d'aménagement et de développement durable.",
       ctaContact: 'ME CONTACTER',
-      ctaExpertise: 'DÉCOUVRIR MON EXPERTISE',
+      ctaExpertise: 'RÉFÉRENCES',
       keywords: ['DIAGNOSTIC', 'URBANISME', 'AMÉNAGEMENT', 'HABITAT', 'FONCIER', 'PROGRAMMATION', 'EXPERTISE', 'ÉVALUATION'],
     },
     approach: {
@@ -42,7 +42,7 @@ export const content = {
       eyebrow: 'Présentation',
       title: 'Une expertise indépendante au service de projets complexes',
       intro:
-        "L'activité est développée sous statut d'Auto-Entrepreneur et s'appuie sur une expérience professionnelle approfondie.",
+        "L'activité est développée sous statut de Consultant Indépendant et s'appuie sur une expérience professionnelle approfondie.",
       text1:
         "Les missions peuvent porter sur le diagnostic territorial, les études urbaines et foncières, la programmation, l'expertise technique, l'assistance à maîtrise d'ouvrage, l'évaluation de projets ainsi que l'accompagnement méthodologique et stratégique.",
       text2:
@@ -56,14 +56,14 @@ export const content = {
       title: 'Hassan Siraj',
       photo: 'Photo professionnelle',
       bio1:
-        "Architecte-urbaniste et expert en aménagement du territoire, je dispose de près de trente années d'expérience dans la conception, l'analyse et l'accompagnement de projets urbains et territoriaux.",
+        "Architecte-urbaniste et expert en aménagement du territoire, j'exerce depuis 1993 dans la conception, l'analyse et l'accompagnement de projets urbains et territoriaux.",
       bio2:
         "Mon parcours professionnel m'a permis de développer une expertise transversale couvrant l'architecture, l'urbanisme, l'aménagement du territoire, le foncier, l'habitat et la programmation urbaine, ainsi que l'évaluation technique et réglementaire des projets.",
       bio3:
         "J'interviens auprès des acteurs publics et privés pour apporter une expertise indépendante, structurée et directement opérationnelle, depuis le diagnostic et l'identification des enjeux jusqu'à la définition de stratégies, de programmes et de solutions adaptées aux réalités du territoire.",
       info: {
-        status: 'Auto-Entrepreneur',
-        experience: '30+ années',
+        status: 'Consultant Indépendant',
+        experience: 'Depuis 1993',
         scope: 'Public & Privé',
         statusLabel: 'Statut',
         experienceLabel: 'Expérience',
@@ -117,8 +117,8 @@ export const content = {
       title: 'Formation & Expérience',
       items: [
         { year: 'À compléter', title: "Diplôme d'Architecture", desc: 'École / Université — Maroc' },
-        { year: '30+ ans', title: 'Expérience professionnelle', desc: 'Architecture, Urbanisme & Aménagement du Territoire au Maroc' },
-        { year: 'Actuel', title: 'Expert Indépendant', desc: 'Auto-Entrepreneur — Conseil & Expertise en Architecture et Urbanisme' },
+        { year: 'Depuis 1993', title: 'Expérience professionnelle', desc: 'Architecture, Urbanisme & Aménagement du Territoire au Maroc' },
+        { year: 'Actuel', title: 'Expert Indépendant', desc: 'Consultant Indépendant — Conseil & Expertise en Architecture et Urbanisme' },
       ],
     },
     contact: {
@@ -152,7 +152,7 @@ export const content = {
       tagline:
         'From territorial analysis to defining strategies and adapted solutions, I support public and private actors in their development and sustainable development projects.',
       ctaContact: 'CONTACT ME',
-      ctaExpertise: 'DISCOVER MY EXPERTISE',
+      ctaExpertise: 'REFERENCES',
       keywords: ['DIAGNOSTIC', 'URBAN PLANNING', 'DEVELOPMENT', 'HOUSING', 'LAND', 'PROGRAMMING', 'EXPERTISE', 'EVALUATION'],
     },
     approach: {
@@ -169,7 +169,7 @@ export const content = {
     activity: {
       eyebrow: 'Overview',
       title: 'Independent expertise at the service of complex projects',
-      intro: 'The activity is developed under self-employed status and is based on extensive professional experience.',
+      intro: 'The activity is developed as an Independent Consultant and is based on extensive professional experience.',
       text1:
         'Missions may cover territorial diagnosis, urban and land studies, programming, technical expertise, project management assistance, project evaluation as well as methodological and strategic support.',
       text2: "Each intervention is organized according to the client's objectives, the territorial context and the level of expertise required.",
@@ -182,14 +182,14 @@ export const content = {
       title: 'Independent and cross-disciplinary expertise',
       photo: 'Professional photo',
       bio1:
-        'Architect-urban planner and territorial planning expert, I have nearly thirty years of experience in the design, analysis and support of urban and territorial projects.',
+        'Architect-urban planner and territorial planning expert, I have been practicing since 1993 in the design, analysis and support of urban and territorial projects.',
       bio2:
         'My professional background has allowed me to develop cross-disciplinary expertise covering architecture, urban planning, land management, housing and urban programming, as well as technical and regulatory project evaluation.',
       bio3:
         'I work with public and private stakeholders to provide independent, structured and directly operational expertise, from diagnosis and issue identification through to the definition of strategies, programs and solutions adapted to territorial realities.',
       info: {
-        status: 'Self-Employed',
-        experience: '30+ years',
+        status: 'Independent Consultant',
+        experience: 'Since 1993',
         scope: 'Public & Private',
         statusLabel: 'Status',
         experienceLabel: 'Experience',
@@ -219,8 +219,8 @@ export const content = {
       title: 'Education & Experience',
       items: [
         { year: 'To be completed', title: 'Architecture Degree', desc: 'School / University — Morocco' },
-        { year: '30+ yrs', title: 'Professional experience', desc: 'Architecture, Urban Planning & Territorial Development in Morocco' },
-        { year: 'Current', title: 'Independent Expert', desc: 'Self-Employed — Architecture and Urban Planning Consultancy & Expertise' },
+        { year: 'Since 1993', title: 'Professional experience', desc: 'Architecture, Urban Planning & Territorial Development in Morocco' },
+        { year: 'Current', title: 'Independent Expert', desc: 'Independent Consultant — Architecture and Urban Planning Consultancy & Expertise' },
       ],
     },
     contact: {
