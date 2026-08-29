@@ -1,0 +1,6 @@
+# robots.txt for hassansiraj.ma
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://hassansiraj.ma/sitemap.xml
